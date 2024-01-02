@@ -3,11 +3,7 @@ Kubernetes Cluster No Azure - The Hard way
 1ª Parte - Criação da infraestutura: VM, Rede, etc.
 
 
-
-
-
-
-# Criar um UID para usar em todos os nomes relacionados com o cluster. Há quem use 8 carateres, penso que 6 bastam para não haver sobreposição com outros nomes no Azure. Com este identificador, também conseguimos diferenciar este conjunto de Resources de outros que já tenhamos ou que venhamos a criar.
+Criar um UID para usar em todos os nomes relacionados com o cluster. Há quem use 8 carateres, penso que 6 bastam para não haver sobreposição com outros nomes no Azure. Com este identificador, também conseguimos diferenciar este conjunto de Resources de outros que já tenhamos ou que venhamos a criar.
 RESOURCE_UID=$(uuidgen | cut -c1-6)
 echo "RESOURCE_UID: $RESOURCE_UID"
 
